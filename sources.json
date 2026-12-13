@@ -1,0 +1,108 @@
+{
+  "_comentario": "'hubs' são as páginas-índice de onde o robô sai seguindo links internos de promoção — é a espinha dorsal. 'casas_bet_br' só funciona com opcoes.casas_com_js ligado (os sites das casas são feitos em JavaScript). 'fontes_desativadas' desliga um domínio sem apagar a linha.",
+
+  "hubs": [
+    "https://www.gazetaesportiva.com/apostas/bonus",
+    "https://www.gazetaesportiva.com/apostas/cassinos-online",
+    "https://www.gazetaesportiva.com/apostas/cassinos-online/bonus",
+    "https://www.lance.com.br/sites-de-apostas/casas-de-apostas-com-bonus.html",
+    "https://www.lance.com.br/sites-de-apostas/cassino/melhores-cassinos-online.html",
+    "https://www.lance.com.br/sites-de-apostas/bets-autorizadas.html",
+    "https://www.metropoles.com/apostas/casas-de-apostas-com-bonus",
+    "https://www.fogaonet.com/apostas/bets-autorizadas/",
+    "https://www.gazetadopovo.com.br/conteudo-publicitario/apostas/plataformas-legalizadas/",
+    "https://www.correiobraziliense.com.br/apostas/",
+    "https://apostas.uai.com.br/bonus/",
+    "https://www.gazetadopovo.com.br/conteudo-publicitario/apostas/bonus-sem-deposito/",
+    "https://www.meutimao.com.br/apostas/cassino/bonus",
+    "https://www.umdoisesportes.com.br/apostas/cassino/bonus-sem-deposito/",
+    "https://www.umdoisesportes.com.br/apostas/cassino/cassinos-com-rodadas-gratis/",
+    "https://superpoker.com.br/cassino/giros-gratis",
+    "https://www.netflu.com.br/apostas/rodadas-gratis/",
+    "https://cardmates.com.br/cassinos-online/bonus/rodadas-gratis",
+    "https://www.em.com.br/apostas/cassinos-que-pagam-via-pix/",
+    "https://www.casino.org/pt-br/bonus/sem-deposito/"
+  ],
+
+  "casas_bet_br": [
+    "bet365.bet.br",
+    "betano.bet.br",
+    "superbet.bet.br",
+    "kto.bet.br",
+    "novibet.bet.br",
+    "betfair.bet.br",
+    "sportingbet.bet.br",
+    "betsson.bet.br",
+    "parimatch.bet.br",
+    "betnacional.bet.br",
+    "esportesdasorte.bet.br",
+    "estrelabet.bet.br",
+    "bet7k.bet.br",
+    "blaze.bet.br",
+    "brazino777.bet.br",
+    "mrjack.bet.br",
+    "jonbet.bet.br",
+    "f12.bet.br",
+    "lotogreen.bet.br",
+    "reals.bet.br",
+    "br4bet.bet.br",
+    "vaidebet.bet.br",
+    "apostaganha.bet.br",
+    "luvabet.bet.br",
+    "betfast.bet.br",
+    "h2bet.bet.br",
+    "betesporte.bet.br",
+    "cassinopix.bet.br"
+  ],
+
+  "rotas_promocao": [
+    "/promocoes",
+    "/"
+  ],
+
+  "_nota_buscas": "Reforço oportunista: o buscador filtra tema de aposta e rende pouco. Os hubs acima é que fazem o trabalho. Mantenha a lista curta para não entupir a fila.",
+  "buscas": [
+    "bônus sem depósito cassino online Brasil",
+    "rodadas grátis cassino promoção brasileira",
+    "código promocional casa de apostas Brasil",
+    "cashback cassino online Brasil promoção"
+  ],
+
+  "sementes": [],
+
+  "fontes_desativadas": [],
+
+  "marcas_conhecidas": [
+    "bet365", "betano", "superbet", "kto", "rivalo", "novibet", "betfair",
+    "sportingbet", "betsson", "parimatch", "betnacional", "esportes da sorte",
+    "estrela bet", "estrelabet", "vera bet", "verabet", "blaze", "stake",
+    "pixbet", "bet7k", "cassino pix", "cassinopix", "brazino777", "1xbet",
+    "leovegas", "mr jack", "mrjack", "jonbet", "seguro bet", "betmgm",
+    "f12 bet", "f12bet", "lotogreen", "reals", "br4bet", "multibet",
+    "apostaganha", "aposta ganha", "hiperbet", "bateubet", "betfast",
+    "vaidebet", "luvabet", "h2bet", "betesporte", "mc games", "mcgames",
+    "betpix365", "seubet", "faz1bet", "9f game", "esportiva bet"
+  ],
+
+  "dominios_bloqueados": [
+    "youtube.com", "facebook.com", "instagram.com", "twitter.com", "x.com",
+    "tiktok.com", "reddit.com", "pinterest.com", "linkedin.com", "telegram.org",
+    "mercadolivre.com.br", "amazon.com", "shopee.com.br", "olx.com.br",
+    "gov.br", "wikipedia.org"
+  ],
+
+  "opcoes": {
+    "links_por_hub": 13,
+    "provas_para_aprender": 2,
+    "resultados_por_busca": 8,
+    "max_paginas": 250,
+    "casas_com_js": false,
+    "pausa_entre_dominios_seg": 2.5,
+    "pausa_entre_buscas_seg": 4.0,
+    "timeout_seg": 20,
+    "threads": 5,
+    "respeitar_robots": true,
+    "dias_para_expirar": 21,
+    "score_minimo": 3
+  }
+}

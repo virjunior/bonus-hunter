@@ -1,0 +1,18 @@
+# Credenciais (token do Telegram, chave do WhatsApp): nunca versionar.
+# Copie config_local.example.json para config_local.json, ou rode configurar.py.
+config_local.json
+
+# Tudo o que o robo gera ao rodar: ofertas, banco, log, relatorio.
+dados/
+*.log
+*.db
+
+# Anotacoes de trabalho, ficam so no PC
+CLAUDE.md
+HISTORICO.md
+APRENDIZADO.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc

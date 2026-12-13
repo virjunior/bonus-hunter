@@ -1,0 +1,7 @@
+{
+  "whatsapp": { "ativo": false, "telefone": "", "apikey": "" },
+  "telegram": { "ativo": false, "token": "", "chat_id": "", "enviar_relatorio": false },
+  "notificacao_windows": true,
+  "max_ofertas_por_aviso": 10,
+  "score_minimo_aviso": 3
+}
